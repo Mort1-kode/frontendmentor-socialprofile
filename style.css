@@ -1,0 +1,66 @@
+body{
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    display: flex;
+    background-color: #101010;
+}
+
+.profilbox{
+    text-align: center;
+    border-radius: 2px black;
+    align-items: center;
+    padding: 20px;
+    border: 2px solid black;
+    color: white;
+    background-color: #191919;
+    border-radius: 12px;
+    border: none;
+    width: 350px;
+}
+
+.profilbox img {
+    border-radius: 50%;
+    width: 100px;
+}
+
+h2 {
+    color: #7E9E1B;
+    margin-top: 0px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.buttonbox {
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;
+    
+}
+
+button {
+    color: white;
+    background-color: #292929;
+    border-radius: 7px;
+    border: none;
+    height: 45px;
+    font-weight: bold; 
+    font-size: 14px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+h3{
+    opacity: 0.7;
+    font-size: 14px;
+    font-weight: normal;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+h1{
+    margin-bottom: 5px;
+    font-size: 25px;
+}
+
